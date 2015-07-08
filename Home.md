@@ -10,7 +10,7 @@ The JavaScript client supports Node.js and JavaScript.
 * [[Self Hosted Options|self-hosted-options]]
 
 ## JavaScript / Node.js Examples & Demos
-* [[JavaScript Demo|javascript-demo]]
+* [[JavaScript Example|javascript-example]]
 * [[Node.js Demo|nodejs-demo]]
 * [[RequireJS Example|requirejs-example]]
 * [[SystemJS Example|systemjs-example]]

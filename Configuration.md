@@ -1,12 +1,12 @@
 ## Exceptionless JavaScript / Node.js Client Configuration
 
 ## Index
-* Installation
- * JavaScript
- * Node.js
-* Configuration
- * JavaScript
- * Node.js
+* [Installation](#installation)
+ * [JavaScript](#javascript)
+ * [Node.js](#nodejs)
+* [Configuration](#configuration)
+ * [JavaScript](#javascript-1)
+ * [Node.js](#nodejas-1)
 
 ***
 ***

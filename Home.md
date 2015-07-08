@@ -14,5 +14,5 @@ The JavaScript client supports Node.js and JavaScript.
 * [[RequireJS Example|requirejs-example]]
 * [[SystemJS Example|systemjs-example]]
 * [[TypeScript Example|typescript-example]]
-* [[Express Example|express-example]]
+* [[Express Example|express.js-example]]
 * [[Client Configuration Settings/Values|client-configuration-examplesvalues]]

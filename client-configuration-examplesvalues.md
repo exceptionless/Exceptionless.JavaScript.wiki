@@ -38,7 +38,7 @@ exceptionless.ExceptionlessClient.default.config.addPlugin('Conditionally cancel
 
 ***
 
-## Subscribing to Settings Changes
+## Subscribing to Setting Changes
 
 To be notified when client configuration settings change, subscribe to them using the below code.
 

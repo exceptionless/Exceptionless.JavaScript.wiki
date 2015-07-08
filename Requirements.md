@@ -1,0 +1,1 @@
+## Exceptionless JavaScript / Node.js Client Requirements

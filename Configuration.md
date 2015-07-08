@@ -41,19 +41,19 @@ _NOTE: The only required setting that you need to configure is the client's `api
 
 ### JavaScript
 
-1. You can configure the `apiKey` as part of the script tag. This will be applied to all new instances of the ExceptionlessClient
+1 - Configure the `apiKey` as part of the script tag. This will be applied to all new instances of the ExceptionlessClient
 
 ```javascript
 <script src="bower_components/exceptionless/dist/exceptionless.min.js?apiKey=API_KEY_HERE"></script>
 ```
 
-2. You can set the `apiKey` on the default ExceptionlessClient instance.
+2 - Set the `apiKey` on the default ExceptionlessClient instance.
 
 ```javascript
 exceptionless.ExceptionlessClient.default.config.apiKey = 'API_KEY_HERE';
 ```
 
-3. You can create a new instance of the ExceptionlessClient and specify the `apiKey`, `serverUrl` or [configuration object](https://github.com/exceptionless/Exceptionless.JavaScript/blob/master/src/configuration/IConfigurationSettings.ts).
+3 - Create a new instance of the ExceptionlessClient and specify the `apiKey`, `serverUrl` or [configuration object](https://github.com/exceptionless/Exceptionless.JavaScript/blob/master/src/configuration/IConfigurationSettings.ts).
 
 ```javascript
 var client = new exceptionless.ExceptionlessClient('API_KEY_HERE');
@@ -69,14 +69,14 @@ submissionBatchSize: 100
 
 ### Node.js
 
-1. You can set the `apiKey` on the default ExceptionlessClient instance.
+1 - Set the `apiKey` on the default ExceptionlessClient instance.
 
 ```javascript
 var client = require('exceptionless.node').ExceptionlessClient.default;
 client.config.apiKey = 'API_KEY_HERE';
 ```
 
-2. You can create a new instance of the ExceptionlessClient and specify the `apiKey`, `serverUrl` or [configuration object](https://github.com/exceptionless/Exceptionless.JavaScript/blob/master/src/configuration/IConfigurationSettings.ts).
+2 - Create a new instance of the ExceptionlessClient and specify the `apiKey`, `serverUrl` or [configuration object](https://github.com/exceptionless/Exceptionless.JavaScript/blob/master/src/configuration/IConfigurationSettings.ts).
 
 ```javascript
 var exceptionless = require('exceptionless.node');

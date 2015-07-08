@@ -11,7 +11,6 @@ The JavaScript client supports Node.js and JavaScript.
 
 ## JavaScript / Node.js Examples & Demos
 * [[JavaScript Example|javascript-example]]
-* [[Node.js Demo|nodejs-demo]]
 * [[RequireJS Example|requirejs-example]]
 * [[SystemJS Example|systemjs-example]]
 * [[TypeScript Example|typescript-example]]

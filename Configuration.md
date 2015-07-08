@@ -6,7 +6,7 @@
  * [Node.js](#nodejs)
 * [Configuration](#configuration)
  * [JavaScript](#javascript-1)
- * [Node.js](#nodejas-1)
+ * [Node.js](#nodejs-1)
 
 ***
 ***

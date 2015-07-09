@@ -16,3 +16,4 @@
 
 * Other Documentation
  * [Primary Docs](https://github.com/exceptionless/Exceptionless/wiki)
+ * [.NET Client Docs](https://github.com/exceptionless/Exceptionless.Net/wiki)

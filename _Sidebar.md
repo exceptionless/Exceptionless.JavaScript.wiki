@@ -4,7 +4,6 @@
  * [[Client Configuration|configuration]]
  * [[Sending Events|sending-events]]
  * [[Self Hosted Options|self-hosted-options]]
- * [Requirements](Requirements)
 
 * Examples & Demos
  * [[JavaScript Example|javascript-example]]

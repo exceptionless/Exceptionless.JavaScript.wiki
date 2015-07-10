@@ -8,7 +8,6 @@ The JavaScript client supports Node.js and JavaScript.
 * [[Client Configuration|configuration]]
 * [[Sending Events|sending-events]]
 * [[Self Hosted Options|self-hosted-options]]
-* [Requirements](Requirements)
 
 ## JavaScript / Node.js Examples & Demos
 * [[JavaScript Example|javascript-example]]

@@ -4,7 +4,7 @@ The Exceptionless client can also be configured to send data to your self hosted
 
 ### JavaScript
 
-You can set the `serverUrl`` on the default ExceptionlessClient instance.
+You can set the `serverUrl` on the default ExceptionlessClient instance.
 
 ```javascript
 exceptionless.ExceptionlessClient.default.config.serverUrl = 'http://localhost:50000';

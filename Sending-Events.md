@@ -8,7 +8,7 @@ You can send us log messages, feature usages, or other kinds of events easily wi
 // javascript
 var client = exceptionless.ExceptionlessClient.default;
 // Node.Js
-// var client = require('exceptionless.node').ExceptionlessClient.default;
+// var client = require('exceptionless').ExceptionlessClient.default;
 
 client.submitLog('Logging made easy');
 
@@ -37,7 +37,7 @@ In addition to automatically sending all unhandled exceptions, you may want to m
 // javascript
 var client = exceptionless.ExceptionlessClient.default;
 // Node.Js
-// var client = require('exceptionless.node').ExceptionlessClient.default;
+// var client = require('exceptionless').ExceptionlessClient.default;
 
 try {
   throw new Error('test');
@@ -54,7 +54,7 @@ You can easily include additional information in your error reports using our fl
 // javascript
 var client = exceptionless.ExceptionlessClient.default;
 // Node.Js
-// var client = require('exceptionless.node').ExceptionlessClient.default;
+// var client = require('exceptionless').ExceptionlessClient.default;
 
 try {
   throw new Error('Unable to create order from quote.');

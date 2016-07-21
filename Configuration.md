@@ -7,6 +7,7 @@
 * [Configuration](#configuration)
  * [JavaScript](#javascript-1)
  * [Node.js](#nodejs-1)
+* [Versioning](#versioning)
 
 ***
 ***
@@ -72,14 +73,14 @@ submissionBatchSize: 100
 1 - Set the `apiKey` on the default ExceptionlessClient instance.
 
 ```javascript
-var client = require('exceptionless.node').ExceptionlessClient.default;
+var client = require('exceptionless').ExceptionlessClient.default;
 client.config.apiKey = 'API_KEY_HERE';
 ```
 
 2 - Create a new instance of the ExceptionlessClient and specify the `apiKey`, `serverUrl` or [configuration object](https://github.com/exceptionless/Exceptionless.JavaScript/blob/master/src/configuration/IConfigurationSettings.ts).
 
 ```javascript
-var exceptionless = require('exceptionless.node');
+var exceptionless = require('exceptionless');
 
 var client = new exceptionless.ExceptionlessClient('API_KEY_HERE');
 // or with a api key and server url.
@@ -90,4 +91,18 @@ apiKey: 'API_KEY_HERE',
 serverUrl: 'http://localhost:50000',
 submissionBatchSize: 100
 });
+```
+
+## Versioning
+By specifying an application version you can [enable additional functionality](https://github.com/exceptionless/Exceptionless/wiki/Versioning). It's a good practice to specify an application version if possible using the code below.
+
+### JavaScript
+```javascript
+exceptionless.ExceptionlessClient.default.config.setVersion("1.2.3");
+```
+
+### Node.js
+```javascript
+var exceptionless = require('exceptionless');
+exceptionless.ExceptionlessClient.default.config.setVersion("1.2.3");
 ```

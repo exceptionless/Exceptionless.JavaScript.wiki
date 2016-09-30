@@ -14,6 +14,7 @@ The JavaScript client supports Node.js and JavaScript.
 * [[RequireJS Example|requirejs-example]]
 * [[SystemJS Example|systemjs-example]]
 * [[TypeScript Example|typescript-example]]
+* [[Angular Example|angular-example]]
 * [[Express Example|express.js-example]]
 * [[Client Configuration Settings/Values|client-configuration-values]]
 * [[Reference Ids|https://github.com/exceptionless/Exceptionless/wiki/Reference-Ids]]

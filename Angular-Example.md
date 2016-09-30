@@ -4,8 +4,8 @@ Exceptionless will automatically capture any unhandled errors that are thrown. H
 
 1. Add the Exceptionless and Angular integrations scripts to you page.
 ```html
-<script src="bower_components/exceptionless/dist/exceptionless.js"></script>
-<script src="bower_components/exceptionless/dist/integrations/angular.js"></script>
+<script src="[bower_components/exceptionless/dist/exceptionless.js](https://github.com/exceptionless/Exceptionless.JavaScript/blob/master/dist/exceptionless.js)"></script>
+<script src="[bower_components/exceptionless/dist/integrations/angular.js](https://github.com/exceptionless/Exceptionless.JavaScript/blob/master/dist/integrations/angular.js)"></script>
 ```
 2. Finally, import the `exceptionless` Angular module and inside of your app's configure message set the api key and any other settings. 
 ```js

@@ -1,6 +1,6 @@
 ## Exceptionless Angular Example for the JavaScript / Node.js Client
 
-Exceptionless will automatically capture any unhandled errors that are thrown. However, angular errors are sent through an `$exceptionHandler` pipeline. To fully integrate with angular we need to add an Exceptionless integration for Angular! Doing so will cause Exceptionless to start collecting unhandled Angular errors, 404s, and $log messages quickly.
+Exceptionless will automatically capture any unhandled errors that are thrown. However, angular errors are sent through an [`$exceptionHandler` service](https://docs.angularjs.org/api/ng/service/$exceptionHandler). To fully integrate with angular we need to add an Exceptionless integration for Angular! Doing so will cause Exceptionless to start collecting unhandled Angular errors, 404s, and $log messages quickly.
 
 1. Add the Exceptionless and Angular integrations scripts to you page.
 ```html

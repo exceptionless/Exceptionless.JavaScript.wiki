@@ -25,7 +25,7 @@ We have built a quick [Angular sample app](https://github.com/exceptionless/Exce
 
 **Run the sample app by following the steps below:**
 
-1. Install [Node.js](https://nodejs.org/)
+1. Install [Node.js](https://nodejs.org/) (_this is only required to run the http server_)
 2. [Clone or download our repository from GitHub](https://github.com/exceptionless/Exceptionless.JavaScript).
 3. Navigate to the example\angular folder via the command line (e.g., cd example\angular)
 4. Open app.constants.js in your favorite text editor and set the [apiKey and server url](https://github.com/exceptionless/Exceptionless.JavaScript/blob/master/example/angular/app/app.constants.js#L6-L7). If you are not running a local Exceptionless server, please comment out [this line](https://github.com/exceptionless/Exceptionless.JavaScript/blob/master/example/angular/app/app.js#L12).

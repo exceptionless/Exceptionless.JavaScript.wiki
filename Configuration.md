@@ -31,7 +31,7 @@
 1. Add the Exceptionless client to your app:
 
 ```javascript
-var client = require('exceptionless.node').ExceptionlessClient.default;
+var client = require('exceptionless').ExceptionlessClient.default;
 ```
 
 ***

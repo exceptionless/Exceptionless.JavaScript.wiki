@@ -25,13 +25,14 @@ We have built a quick [Express.js sample app](https://github.com/exceptionless/E
 **Run the sample app by following the steps below:**
 
 1. Install [Node.js](https://nodejs.org/)
-1. [Clone or download our repository from GitHub](https://github.com/exceptionless/Exceptionless.JavaScript).
-1. Navigate to the example\express folder via the command line (e.g., cd example\express)
-1. Run npm install
-1. Open app.js in your favorite text editor and set the [apiKey](https://github.com/exceptionless/Exceptionless.JavaScript/blob/master/example/express/app.js#L5-L6).
-1. Run node app.js.
-1. Navigate to <http://localhost:3000> in your browser to view the express app.
-1. To create an error, navigate to <http://localhost:3000/boom>
+2. [Clone or download our repository from GitHub](https://github.com/exceptionless/Exceptionless.JavaScript).
+3. Run `npm install`. This steps is required because we reference the exceptionless package from the root dist folder.
+4. Navigate to the `example\express` folder via the command line (e.g., cd example\express)
+5. Run `npm install`
+6. Open app.js in your favorite text editor and set the [apiKey](https://github.com/exceptionless/Exceptionless.JavaScript/blob/master/example/express/app.js#L5-L6).
+7. Run node app.js.
+8. Navigate to <http://localhost:3000> in your browser to view the express app.
+9. To create an error, navigate to <http://localhost:3000/boom>
 
 ### Troubleshooting
 

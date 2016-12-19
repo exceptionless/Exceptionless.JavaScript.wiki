@@ -3,6 +3,7 @@
 * General Info
  * [[Client Configuration|configuration]]
  * [[Sending Events|sending-events]]
+ * [[Troubleshooting|troubleshooting]]
  * [[Self Hosted Options|self-hosted-options]]
 
 * Examples & Demos

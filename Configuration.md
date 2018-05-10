@@ -2,11 +2,12 @@
 
 ## Index
 * [Installation](#installation)
- * [JavaScript](#javascript)
- * [Node.js](#nodejs)
+  * [JavaScript](#javascript)
+  * [Node.js](#nodejs)
 * [Configuration](#configuration)
- * [JavaScript](#javascript-1)
- * [Node.js](#nodejs-1)
+  * [JavaScript](#javascript-1)
+  * [Node.js](#nodejs-1)
+  * [General Data Protection Regulation](#general-data-protection-regulation)
 * [Versioning](#versioning)
 
 ***
@@ -92,6 +93,9 @@ serverUrl: 'http://localhost:50000',
 submissionBatchSize: 100
 });
 ```
+
+### General Data Protection Regulation
+Coming soon.
 
 ## Versioning
 By specifying an application version you can [enable additional functionality](https://github.com/exceptionless/Exceptionless/wiki/Versioning). It's a good practice to specify an application version if possible using the code below.
